@@ -52,11 +52,11 @@ Radio Co-Processing: Once we are able to successfully establish communication ov
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at (https://github.com/sachininja/final-project-SachinMathad).
+Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-sachininja.
 
-Application code for Bluetooth and instruction parsing will be hosted in a repository at (https://github.com/suja8742/final-project-Sudarshan-Jagannathan).
+Application code for Bluetooth and instruction parsing will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-suja8742.
 
-We request 1 additional repository for the I2S application and driver hosted at Daanish Shariff's repository, if necessary. 
+We request 1 additional repository for the I2S application and driver hosted at Daanish Shariff's repository, if necessary. https://github.com/cu-ecen-aeld/final-project-dash6424
 
 # Group Overview
 
