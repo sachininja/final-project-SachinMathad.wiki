@@ -69,5 +69,5 @@ We request 1 additional repository for the I2S application and driver hosted at 
 - Server-side file parsing to decode instructions to be performed by the Speaker.  
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/users/sachininja/projects/1/views/1?groupedBy%5BcolumnId%5D=39014094
 # 
