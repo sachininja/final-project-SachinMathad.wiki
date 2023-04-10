@@ -18,6 +18,7 @@ Here is a list of projects we are attempting to refer to, with the possibility o
 5. https://github.com/hananabilabd/Raspberry-pi-Bluetooth-MusicBox-using-Buildroot
 6. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Enabling-Built-in-Bluetooth-Module-and-a-GATT-server-application-on-Raspberry-Pi-3-B-Plus
 7. https://github.com/cu-ecen-aeld/final-project-Amey2904dash/wiki/Project-Overview
+8. https://github.com/taylorxv/raspberry-pi-i2s-driver
 
 # Previously Discussed Content
 As of now, we do not intend to use any of the assignment content directly, with the possibility of referring to certain sections (Eg: Multi-threading, locking, IPC, Buildroot etc.). This page will be updated to reflect this as development progressions, and the sources will be credited in the code stack as well. 
