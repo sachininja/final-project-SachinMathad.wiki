@@ -4,7 +4,7 @@ This project is an attempt to develop an Embedded linux Audio playback device th
 ## Block Diagram
 ![Block Diagram](https://user-images.githubusercontent.com/89759809/230816935-fb01f33f-a79f-462b-bd63-6b77824d9277.png)
 
-## Software Architecture
+## Software Architecture Diagram
 ![Arch Diagram](https://user-images.githubusercontent.com/89759809/230816967-8d9b8a2c-ddef-4fd1-8377-3d13e3120beb.png)
 
 # Target Build System
