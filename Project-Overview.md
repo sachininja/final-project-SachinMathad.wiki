@@ -1,5 +1,5 @@
 # Overview
-This project is an attempt to develop an Embedded linux Audio playback device that is controlled over BLE. The command sequence involves a client-server BLE design where the instructions are written from the GATT client to the server. An application on the server device parses these instructions and plays an appropriate .wav file via a speaker interfaced over an I2S interface. The client and server devices will both be a Raspberry Pi 3B+ running Raspbian. The client RPi will feature a UI to decide the instruction to be sent to the serve Raspberry Pi; this client RPi will not feature a deployable build created using Buildroot, and will run the out-of-the-box Raspbian image. The Server RPi runs a deployable Embedded Linux image carefully curated to work as a Bluetooth-based audio playback device, built using Buildroot. 
+This project is to develop an Embedded linux Audio playback device that is controlled over BLE. The command sequence involves a client-server BLE design where the instructions are written from the GATT client to the server. An application on the server device parses these instructions and plays an appropriate wave file via a speaker interfaced over an I2S interface. The client and server devices are both Raspberry Pi 3B+. The client RPi has a UI to decide the instructions sent to the serve Raspberry Pi. Client is run on out-of-the-box Raspbian image. The Server RPi runs a deployable Embedded Linux image carefully curated to work as a Bluetooth-based audio playback device, built using Buildroot. 
 
 ## Block Diagram
 ![Block Diagram](https://user-images.githubusercontent.com/89759809/230816935-fb01f33f-a79f-462b-bd63-6b77824d9277.png)
@@ -21,10 +21,9 @@ Here is a list of projects we are attempting to refer to, with the possibility o
 2. https://tewarid.github.io/2014/10/29/bluetooth-on-raspberry-pi-with-buildroot.html
 3.https://youtu.be/MxKzwvF_eBA
 4. https://www.linuxfromscratch.org/blfs/view/svn/general/bluez.html
-5. https://github.com/hananabilabd/Raspberry-pi-Bluetooth-MusicBox-using-Buildroot
-6. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Enabling-Built-in-Bluetooth-Module-and-a-GATT-server-application-on-Raspberry-Pi-3-B-Plus
-7. https://github.com/cu-ecen-aeld/final-project-Amey2904dash/wiki/Project-Overview
-8. https://github.com/taylorxv/raspberry-pi-i2s-driver
+5. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Enabling-Built-in-Bluetooth-Module-and-a-GATT-server-application-on-Raspberry-Pi-3-B-Plus
+6. https://github.com/cu-ecen-aeld/final-project-Amey2904dash/wiki/Project-Overview
+7. https://bytesnbits.co.uk/raspberry-pi-i2s-sound-output
 
 # Previously Discussed Content
 As of now, we do not intend to use any of the assignment content directly, with the possibility of referring to certain sections (Eg: Multi-threading, locking, IPC, Buildroot etc.). This page will be updated to reflect this as development progressions, and the sources will be credited in the code stack as well. 
