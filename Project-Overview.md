@@ -75,4 +75,5 @@ We request 1 additional repository for the I2S application and driver hosted at 
 
 # Schedule Page
 https://github.com/users/sachininja/projects/1/views/1?groupedBy%5BcolumnId%5D=39014094
-# 
+# Student Video Demos
+* https://github.com/sachininja/final-project-SachinMathad/wiki/Daanish-Shariff's-Final-Project-Video
