@@ -17,7 +17,7 @@ This project involves developing an Embedded Linux Audio playback device that is
 * Documented all the buildroot changes required for Audio Playback over RPI.
 
 # Video Outline
-<TODO: insert link to video>
+[demo link](https://drive.google.com/drive/folders/1McEs8ZCQ3ja1iMESZ5HYuPyl-AmB--8b?usp=sharing)
 
 # Challenges
 My most difficult challenge when implementing this project were:
