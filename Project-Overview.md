@@ -41,12 +41,10 @@ In addition, the Bluetooth section will draw references from multiple sources in
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-sachininja.
-
-Application code for Bluetooth and instruction parsing will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-suja8742.
-
-We request 1 additional repository for the I2S application and driver hosted at Daanish Shariff's repository. https://github.com/cu-ecen-aeld/final-project-dash6424
-
+Server Buildroot Repo: https://github.com/cu-ecen-aeld/final-project-sachininja/tree/integrated_build
+BT application code: https://github.com/cu-ecen-aeld/final-project-suja8742
+i2s application code: https://github.com/cu-ecen-aeld/final-project-dash6424
+i2s buildroot repo (independent) : https://github.com/cu-ecen-aeld/final-project-sachininja/tree/i2s-buildroot
 
 # Group Overview
 
@@ -55,7 +53,7 @@ We request 1 additional repository for the I2S application and driver hosted at 
 - I2S Driver to interface the Audio Codec with the Speaker and the Raspberry Pi 3B+
 - Circuit setup for Codec and Speaker modules. 
 - Buildroot Image to include I2S packages. 
-- Script to automate the I2S module. 
+- Script to automate the I2S sequencing audio playback.
 
 2. Sachin Mathad - Embedded Firmware Engineer
 - UI development on Client-side Raspberry Pi.
