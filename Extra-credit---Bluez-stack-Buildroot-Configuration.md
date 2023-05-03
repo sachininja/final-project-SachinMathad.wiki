@@ -196,6 +196,15 @@ register-application (These instructions create objects on the D-bus and to info
 
 Now the server can be connected by any Bluetooth client or Bluetooth LE client app such as lightblue, EFR connect).
 
+## Note
+* If the device connection terminates immediately after connection, the reason could be that the client is already connected to the server. To resolve this if using a mobile as a client, click "Forget this device" in properties of the device found in the mobile's BlueTooth settings
+* For the C implementation, the name of the server is "short name". It can be changed by editing the btgatt-server.c file. The make file is to be updated to pull most recent contents before building again
+* When bluetooth is enabled, UART 1 is assigned for bluetooth chip hence "hciattach /dev/ttyS0 bcm43xx 115200 noflow -" command is used to run bluetooth on S0 port.
+* Alternately, if you are using UART 0 port "hciattach /dev/ttyAMA0 bcm43xx 921600 flow - " command is used to run bluetooth on AMA0 port.  See Reference at https://docs.bitscope.com/pi-serial/#bluetooth
+* If BlueZ utlities directory which contains btgatt-server is not found after installing, the directory can be found in the "/buildroot-assignments-base/buildroot/output/build" directory after a successful build
+
+![Attach a serial UART to the Bluetooth stack](https://github.com/VenkatTata/buildroot-assignments-base/blob/master/Attaching-hci_uart.png)
+
 ## Using RPi as a client (Command Line implementation)
 
 Interactive Command-line based tool started by running "bluetoothctl" in the terminal. Run the below commands to implement a Bluetooth server.
@@ -214,11 +223,3 @@ write <data> (If the attribute has write permissions)
 read (If the attribute has read permissions)
 
 
-## Note
-* If the device connection terminates immediately after connection, the reason could be that the client is already connected to the server. To resolve this if using a mobile as a client, click "Forget this device" in properties of the device found in the mobile's BlueTooth settings
-* For the C implementation, the name of the server is "short name". It can be changed by editing the btgatt-server.c file. The make file is to be updated to pull most recent contents before building again
-* When bluetooth is enabled, UART 1 is assigned for bluetooth chip hence "hciattach /dev/ttyS0 bcm43xx 115200 noflow -" command is used to run bluetooth on S0 port.
-* Alternately, if you are using UART 0 port "hciattach /dev/ttyAMA0 bcm43xx 921600 flow - " command is used to run bluetooth on AMA0 port.  See Reference at https://docs.bitscope.com/pi-serial/#bluetooth
-* If BlueZ utlities directory which contains btgatt-server is not found after installing, the directory can be found in the "/buildroot-assignments-base/buildroot/output/build" directory after a successful build
-
-![Attach a serial UART to the Bluetooth stack](https://github.com/VenkatTata/buildroot-assignments-base/blob/master/Attaching-hci_uart.png)
