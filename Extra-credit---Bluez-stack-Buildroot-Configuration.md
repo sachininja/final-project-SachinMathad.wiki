@@ -63,6 +63,7 @@ If you are using bluetoothctl or bluetoothd or other Bluez utilities, you need t
 -> Open the config.log file using vi and check if the --enable-deprecated-tools has been included. Also, check for --enable-experimental-tools. This ensures that you have built-in hci and bt tools built into your image. 
 -> If this is not included, delete the bluez5-utils-5.xx folder using **rm -rf bluez5-utils-5.xx**.
 -> Navigate back to the buildroot folder and type in make **bluez5-utils-5.xx** in order to build it manually. Now check the config.in file again to verify. 
+![image](https://user-images.githubusercontent.com/89813802/236047244-aa53fa35-7d98-4e52-91bd-b892f76ea5c9.png)
 
 Perform either the manual set up after booting as explained in section `Manual set up of Bluetooth adapter` or include an initialization script as explained in section `Initialization script` 
 
