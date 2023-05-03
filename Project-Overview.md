@@ -45,7 +45,8 @@ Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-pro
 
 Application code for Bluetooth and instruction parsing will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-suja8742.
 
-We request 1 additional repository for the I2S application and driver hosted at Daanish Shariff's repository, if necessary. https://github.com/cu-ecen-aeld/final-project-dash6424
+We request 1 additional repository for the I2S application and driver hosted at Daanish Shariff's repository. https://github.com/cu-ecen-aeld/final-project-dash6424
+
 
 # Group Overview
 
