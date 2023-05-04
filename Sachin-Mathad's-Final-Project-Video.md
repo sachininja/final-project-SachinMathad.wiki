@@ -13,7 +13,8 @@ This project involves developing an Embedded Linux Audio playback device that is
  - Documented buildroot client setup on bluetoothctl. 
 
 ## Video Outline
-
+- https://drive.google.com/file/d/1CZgNDiYbxiILfsJnrWuSLGWaUJwW3EHH/view?usp=share_link
+- The music was recorded over a zoom call and is not clear due to zoom optimizing out music. But you can hear it play if you play after the play and next button is hit, a couple of seconds later when the audio stops being optimized out. 
 ## Challenges 
 
  - Integrating I2S support on buildroot with minimal community support was challenging. 
