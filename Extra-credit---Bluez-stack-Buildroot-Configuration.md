@@ -1,3 +1,4 @@
+
 **(The following changes should be made based on the raspberrypi3_defconfig)**
 **This document has been updated for Bluez version 5.63**
 
@@ -215,12 +216,20 @@ power on
 scan on
 connect <xx:xx:xx MAC Address>
 ```
-Verify that device connects to a server. 
+![bluetoothctl](https://user-images.githubusercontent.com/89759809/236112497-be6b65c5-ed4d-4b93-9698-1930f30ff253.png)
+
+![scan on](https://user-images.githubusercontent.com/89759809/236112483-1e0d4b31-cd15-4bbd-ad7a-e54dc56baac5.png)
+![connect](https://user-images.githubusercontent.com/89759809/236119614-1c425e0a-d7d2-45ca-8160-7fa84b351173.png)
+- Verify that device connects to a server. 
+
+
 ```
 menu gatt
 list-attributes (Use this command to list the attributes of the server)
 select-attribute <UUID> (UUID based on the attribute you want to write to from list-attributes)
 write <data> (If the attribute has write permissions)
 read (If the attribute has read permissions)
+```
+![list attributes](https://user-images.githubusercontent.com/89759809/236120071-32b86445-a650-4a4f-aa0c-77e09fafd44d.png)
 
-
+![writetoselectedattribute](https://user-images.githubusercontent.com/89759809/236120058-54c61b22-d26e-448f-b3c9-80be0cb7da51.png)
