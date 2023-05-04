@@ -13,7 +13,7 @@ This project involves developing an Embedded Linux Audio playback device, contro
 
 # Video Outline
 
-<Video Link>
+- https://drive.google.com/file/d/1DWM0gndtpA67bt8wTYBV8udm_NhILpOO/view?usp=sharing
 
 This Video outlines:
 - Connecting to the Buildroot image running the GATT server script, and sending data to play, stop and change the song that's currently playing. 
